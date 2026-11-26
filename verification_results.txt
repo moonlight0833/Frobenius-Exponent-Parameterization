@@ -1,0 +1,173 @@
+Magma V2.28-3     Thu Nov 19 2026 15:09:40 on anonymous-machine [Seed = 
+3544652033]
+Type ? for help.  Type <Ctrl>-D to quit.
+
+Loading file "verify_pylon_aim.m"
+RUN_SEED=1693322742
+=== PART 1A: exhaustive structured searches for all real Pylon modelings ===
+PYLON_SEARCH_SUMMARY label=Pylon-128-S1 tested=136 skipped=0 h_opt=2 s_opt=3 
+d_opt=6
+PYLON_REFINED_SUMMARY label=Pylon-128-S1 h=2 s=3 distinct_exponents=274 
+pair_count=75076 max_product_weight=6 argmax_A=7 
+argmax_B=554597137599850363154807652352 direct=6 refined=6 refinement_gain=0: 
+PASS
+PYLON_OPT label=Pylon-128-S1 h=2 s=3 d=6 Cprim=121.45 expected=121.45: PASS
+PYLON_SEARCH_SUMMARY label=Pylon-128-S2 tested=136 skipped=0 h_opt=11 s_opt=3 
+d_opt=22
+PYLON_REFINED_SUMMARY label=Pylon-128-S2 h=11 s=3 distinct_exponents=274 
+pair_count=75076 max_product_weight=22 argmax_A=1089036513174490203675593145711\
+1250698752 argmax_B=340614714489656264428788727796784562192 direct=22 refined=22
+refinement_gain=0: PASS
+PYLON_OPT label=Pylon-128-S2 h=11 s=3 d=22 Cprim=127.60 expected=127.60: PASS
+PYLON_SEARCH_SUMMARY label=Pylon-192-S1 tested=196 skipped=0 h_opt=19 s_opt=13 
+d_opt=38
+PYLON_REFINED_SUMMARY label=Pylon-192-S1 h=19 s=13 distinct_exponents=394 
+pair_count=155236 max_product_weight=38 argmax_A=157234642295400222655735993298\
+6904630467084782210696347652 argmax_B=78617321147700111319361975935693476902295\
+5800240056173570 direct=38 refined=38 refinement_gain=0: PASS
+PYLON_OPT label=Pylon-192-S1 h=19 s=13 d=38 Cprim=187.46 expected=187.46: PASS
+PYLON_SEARCH_SUMMARY label=Pylon-192-S2 tested=196 skipped=0 h_opt=2 s_opt=13 
+d_opt=26
+PYLON_REFINED_SUMMARY label=Pylon-192-S2 h=2 s=13 distinct_exponents=394 
+pair_count=155236 max_product_weight=26 argmax_A=295111876382333861888 
+argmax_B=5443853256737122957477541815378151211008 direct=26 refined=26 
+refinement_gain=0: PASS
+PYLON_OPT label=Pylon-192-S2 h=2 s=13 d=26 Cprim=186.57 expected=186.57: PASS
+PYLON_SEARCH_SUMMARY label=Pylon-256-S1 tested=262 skipped=0 h_opt=37 s_opt=39 
+d_opt=78
+PYLON_REFINED_SUMMARY label=Pylon-256-S1 h=37 s=39 distinct_exponents=526 
+pair_count=276676 max_product_weight=78 argmax_A=148213308832704001059185394155\
+92028431826051557717292177243910861614439232176127 
+argmax_B=10384593717050765791129514077585408 direct=78 refined=78 
+refinement_gain=0: PASS
+PYLON_OPT label=Pylon-256-S1 h=37 s=39 d=78 Cprim=253.71 expected=253.71: PASS
+PYLON_SEARCH_SUMMARY label=Pylon-256-S2 tested=262 skipped=0 h_opt=2 s_opt=9 
+d_opt=18
+PYLON_REFINED_SUMMARY label=Pylon-256-S2 h=2 s=9 distinct_exponents=526 
+pair_count=276676 max_product_weight=18 argmax_A=2044 argmax_B=8778913153024 
+direct=18 refined=18 refinement_gain=0: PASS
+PYLON_OPT label=Pylon-256-S2 h=2 s=9 d=18 Cprim=249.55 expected=249.55: PASS
+PYLON_SEARCH_SUMMARY label=Pylon-512-S1 tested=520 skipped=0 h_opt=19 s_opt=23 
+d_opt=46
+PYLON_REFINED_SUMMARY label=Pylon-512-S1 h=19 s=23 distinct_exponents=1042 
+pair_count=1085764 max_product_weight=46 
+argmax_A=6864771473005746545846940693563818596476217567006937064876147592854598\
+4143272848147261205745007159477440391042980078375565539142616642767294296016628\
+94342175 argmax_B=295147869994980737024 direct=46 refined=46 refinement_gain=0: 
+PASS
+PYLON_OPT label=Pylon-512-S1 h=19 s=23 d=46 Cprim=507.78 expected=507.78: PASS
+PYLON_SEARCH_SUMMARY label=Pylon-512-S2 tested=520 skipped=0 h_opt=21 s_opt=2 
+d_opt=42
+PYLON_REFINED_SUMMARY label=Pylon-512-S2 h=21 s=2 distinct_exponents=1042 
+pair_count=1085764 max_product_weight=42 
+argmax_A=4091738381813483718428663444835431319791072868862623645744239763899060\
+6378550637484317341989522148962697176411828000563278321725979646383611083279565\
+0 argmax_B=41899401029770073276709513675015658316386898334510543416575477511187\
+6951202710355048300800956085128413454100074278168487752079767898357014160617456\
+534016 direct=42 refined=42 refinement_gain=0: PASS
+PYLON_OPT label=Pylon-512-S2 h=21 s=2 d=42 Cprim=507.38 expected=507.38: PASS
+
+=== PART 1B: Pylon parameterization and field-level recovery ===
+PYLON_SEARCH_SUMMARY label=reduced-Pylon-S1 tested=12 skipped=0 h_opt=2 s_opt=3 
+d_opt=6
+PYLON_REFINED_SUMMARY label=reduced-Pylon-S1 h=2 s=3 distinct_exponents=26 
+pair_count=676 max_product_weight=6 argmax_A=7 argmax_B=224 direct=6 refined=6 
+refinement_gain=0: PASS
+n=13 e1=8 e2=10 seed=1693322742 modulus=X^13 + X^4 + X^3 + X + 1
+h=2 s=3 d_h=6; parameterization and planted-root checks: PASS
+PYLON_ROOT_CHECK index=1 multiplicity=1 root=w^1517 forward_valid=true 
+planted=false status=VALID
+PYLON_ROOT_CHECK index=2 multiplicity=1 root=w^2087 forward_valid=true 
+planted=true status=VALID
+PYLON_ROOT_CHECK index=3 multiplicity=1 root=w^5503 forward_valid=true 
+planted=false status=VALID
+field polynomial degree=8064; distinct roots=3; nonzero roots=3
+genuine preimages=3; x2=0 spurious=0; other spurious=0; planted preimage 
+recovered=true
+root finding time=0.260 s; PART 1: PASS
+
+=== PART 2: exact Boolean degrees for the same Pylon instance ===
+x(t): coordinate degrees=[ 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ]; bound=2
+k(t): coordinate degrees=[ 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3 ]; bound=3
+A(t): coordinate degrees=[ 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3 ]; bound=3
+B(t): coordinate degrees=[ 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3 ]; bound=3
+F_h(t): coordinate degrees=[ 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6 ]; bound=6
+all coordinate bounds hold=true; every coordinate attains its bound=true
+PART 2 time=3.870 s; PART 2: PASS
+
+=== PART 3: AIM multi-branch parameterization and recovery ===
+AIM_SEARCH_SUMMARY label=AIM-I tested=128 skipped=126 e_opt=27 h_opt=5 
+direct_opt=20 refined_opt=20 refinement_gain=0 branch_degrees=[ 15, 7 ]
+AIM_OPT AIM-I: e=27 h=5 d=20 branch_degrees=[ 15, 7 ] Cprim=118.63 
+expected=118.63; integer_and_gcd_checks=PASS
+AIM_SEARCH_SUMMARY label=AIM-III tested=128 skipped=254 e_opt=29 h_opt=1 
+direct_opt=30 refined_opt=30 refinement_gain=0 branch_degrees=[ 5, 29 ]
+AIM_OPT AIM-III: e=29 h=1 d=30 branch_degrees=[ 5, 29 ] Cprim=182.04 
+expected=182.04; integer_and_gcd_checks=PASS
+AIM_SEARCH_SUMMARY label=AIM-V tested=384 skipped=381 e_opt=53 h_opt=5 
+direct_opt=40 refined_opt=40 refinement_gain=0 branch_degrees=[ 15, 9, 35 ]
+AIM_OPT AIM-V: e=53 h=5 d=40 branch_degrees=[ 15, 9, 35 ] Cprim=245.63 
+expected=245.63; integer_and_gcd_checks=PASS
+AIM_SEARCH_SUMMARY label=reduced-AIM tested=4 skipped=10 e_opt=3 h_opt=1 
+direct_opt=4 refined_opt=4 refinement_gain=0 branch_degrees=[ 2, 3 ]
+reduced AIM exact ANF degrees=[ 4, 4, 4, 4, 4, 4, 4, 4 ]; maximum=4; optimized 
+bound=4
+AIM_ROOT_CHECK index=1 multiplicity=3 root=0 recovered_key=0 forward_valid=false
+planted=false zero_parameter=true
+AIM_ROOT_CHECK index=2 multiplicity=1 root=z^83 recovered_key=z^83 
+forward_valid=false planted=false zero_parameter=false
+AIM_ROOT_CHECK index=3 multiplicity=1 root=z^130 recovered_key=z^130 
+forward_valid=true planted=true zero_parameter=false
+AIM_ROOT_CHECK index=4 multiplicity=1 root=z^140 recovered_key=z^140 
+forward_valid=false planted=false zero_parameter=false
+AIM_ROOT_CHECK index=5 multiplicity=1 root=z^149 recovered_key=z^149 
+forward_valid=false planted=false zero_parameter=false
+reduced AIM: n=8 exponents=(2,3,5), e=3 h=1 d=4 branch degrees=[ 2, 3 ], 
+polynomial degree=28672
+roots=5; forward-valid candidates=1; filtered candidates=4; planted key 
+recovered=true; t=0 root=true
+PART 3: PASS
+
+=== PART 4A: exhaustive refined-degree searches for real AIM2 variants ===
+AIM2_SEARCH_SUMMARY label=AIM2-I tested=64 skipped=63 s_opt=5 branch_degrees=[ 
+21, 31 ] mixed_bounds=[ 26, 36 ] direct_opt=36 refined_opt=36
+AIM2_OPT AIM2-I: s=5 branch_degrees=[ 21, 31 ] mixed_bounds=[ 26, 36 ] direct=36
+refined=36 Cprim=119.68 expected=119.68: PASS
+AIM2_SEARCH_SUMMARY label=AIM2-III tested=64 skipped=127 s_opt=7 
+branch_degrees=[ 23, 41 ] mixed_bounds=[ 30, 48 ] direct_opt=48 refined_opt=48
+AIM2_OPT AIM2-III: s=7 branch_degrees=[ 23, 41 ] mixed_bounds=[ 30, 48 ] 
+direct=48 refined=48 Cprim=182.93 expected=182.93: PASS
+AIM2_SEARCH_SUMMARY label=AIM2-V tested=128 skipped=127 s_opt=49 
+branch_degrees=[ 51, 53, 7 ] mixed_bounds=[ 58, 59, 56 ] direct_opt=102 
+refined_opt=59
+AIM2_V_REFINEMENT direct_bound=102 refined_bound=59 reduction=43: PASS
+AIM2_OPT AIM2-V: s=49 branch_degrees=[ 51, 53, 7 ] mixed_bounds=[ 58, 59, 56 ] 
+direct=102 refined=59 Cprim=246.39 expected=246.39: PASS
+
+=== PART 4B: reduced AIM2 parameterization, exact ANF degrees, and recovery ===
+AIM2_SEARCH_SUMMARY label=reduced-AIM2 tested=4 skipped=3 s_opt=1 
+branch_degrees=[ 3, 5 ] mixed_bounds=[ 4, 6 ] direct_opt=6 refined_opt=6
+reduced AIM2: n=8 input_exponents=[ 3, 5 ] output_exponent=7 s=1 direct=6 
+refined=6 branch_degrees=[ 3, 5 ] mixed_bounds=[ 4, 6 ]
+reduced AIM2 modulus=X^8 + X^4 + X^3 + X^2 + 1; joint parameterization and 
+planted-root checks: PASS
+reduced AIM2 exact ANF degrees=[ 6, 6, 6, 6, 6, 6, 6, 6 ]; maximum=6; 
+optimized_bound=6; direct_bound=6
+PART 4B ANF time=1.300 s
+AIM2_ROOT_CHECK index=1 multiplicity=1 root=zB^29 recovered_key=zB^29 
+branch_values=[ zB^77, zB^149 ] forward_valid=true planted=false 
+zero_parameter=false
+AIM2_ROOT_CHECK index=2 multiplicity=1 root=zB^146 recovered_key=zB^146 
+branch_values=[ zB^203, zB^161 ] forward_valid=true planted=true 
+zero_parameter=false
+AIM2_ROOT_CHECK index=3 multiplicity=1 root=zB^162 recovered_key=zB^162 
+branch_values=[ zB^96, zB^252 ] forward_valid=true planted=false 
+zero_parameter=false
+reduced AIM2 polynomial degree=2965504; roots=3; forward_valid=3; filtered=0; 
+planted_key_recovered=true; zero_root=false
+root finding time=0.200 s; PART 4B: PASS
+PART 4: PASS
+
+ALL VERIFICATIONS PASSED; total CPU time=37.430 s
+
+Total time: 37.439 seconds, Total memory usage: 529.88MB
